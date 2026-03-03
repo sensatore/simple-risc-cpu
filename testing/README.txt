@@ -1,0 +1,1 @@
+The test_output folder is not necessary as it will be created again with run_test.py, but it is inserted anyway as an example

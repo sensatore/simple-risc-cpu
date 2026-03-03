@@ -1,0 +1,40 @@
+{
+    "test_name": "DataFlow_Test",
+    "description": "Test MOV/RCSR/IN/OUT.",
+    "assembly": [
+        "IN R0",
+        "MOV R1, R0",
+        "OUT R1",
+
+        "MOV R2, R1",
+        "OUT R2",
+
+        "MOV R3, R2",
+        "OUT R3",
+
+        "RCSR R0",
+        "OUT R0",
+
+        "MOV R1, R0",
+        "OUT R1",
+        
+        "IN R2",
+        "MOV R3, R2",
+        "MOV R2, R0",
+        "OUT R2",
+        "OUT R3"
+    ],
+    "inputs": ["0xAA", "0x55"],
+    "expected": {
+        "output_stages": [
+            { "value": "0xAA" },
+            { "value": "0xAA" },
+            { "value": "0xAA" },
+            { "value": "0x01" },
+            { "value": "0x01" },
+            { "value": "0x01" },
+            { "value": "0x55" }
+        ],
+        "sr_final": "0x00"
+    }
+}

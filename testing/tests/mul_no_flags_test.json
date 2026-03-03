@@ -1,0 +1,37 @@
+{
+    "test_name": "MUL_No_Flags_Test",
+    "description": "Test MUL without flags.",
+    "assembly": [
+        "IN R0",
+        "IN R1",
+        "MUL R1, R0",
+        "OUT R1",
+
+        "IN R2",
+        "MUL R2, R1",
+        "OUT R2",
+
+        "IN R3",
+        "MUL R3, R2",
+        "OUT R3",
+
+        "MUL R0, R3",
+        "OUT R0",
+        
+        "IN R1",
+        "MUL R1, R0",
+        "OUT R1",
+        "MOV R2, R1"
+    ],
+    "inputs": ["0x02", "0x03", "0x02", "0x02", "0x03"],
+    "expected": {
+        "output_stages": [
+            { "value": "0x06" },
+            { "value": "0x0C" },
+            { "value": "0x18" },
+            { "value": "0x30" },
+            { "value": "0x90" }
+        ],
+        "sr_final": "0x00"
+    }
+}

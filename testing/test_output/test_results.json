@@ -1,0 +1,68 @@
+[
+  {
+    "name": "add_no_flags_test",
+    "status": "PASS",
+    "message": "All checks passed successfully",
+    "log_file": "C:\\Users\\lucad\\Desktop\\simple_cpu\\testing\\test_output\\add_no_flags_test.log"
+  },
+  {
+    "name": "add_with_flags_test",
+    "status": "PASS",
+    "message": "All checks passed successfully",
+    "log_file": "C:\\Users\\lucad\\Desktop\\simple_cpu\\testing\\test_output\\add_with_flags_test.log"
+  },
+  {
+    "name": "dataflow_test",
+    "status": "PASS",
+    "message": "All checks passed successfully",
+    "log_file": "C:\\Users\\lucad\\Desktop\\simple_cpu\\testing\\test_output\\dataflow_test.log"
+  },
+  {
+    "name": "full_alu_test",
+    "status": "PASS",
+    "message": "All checks passed successfully",
+    "log_file": "C:\\Users\\lucad\\Desktop\\simple_cpu\\testing\\test_output\\full_alu_test.log"
+  },
+  {
+    "name": "full_test",
+    "status": "PASS",
+    "message": "All checks passed successfully",
+    "log_file": "C:\\Users\\lucad\\Desktop\\simple_cpu\\testing\\test_output\\full_test.log"
+  },
+  {
+    "name": "full_test_2",
+    "status": "PASS",
+    "message": "All checks passed successfully",
+    "log_file": "C:\\Users\\lucad\\Desktop\\simple_cpu\\testing\\test_output\\full_test_2.log"
+  },
+  {
+    "name": "mul_no_flags_test",
+    "status": "PASS",
+    "message": "All checks passed successfully",
+    "log_file": "C:\\Users\\lucad\\Desktop\\simple_cpu\\testing\\test_output\\mul_no_flags_test.log"
+  },
+  {
+    "name": "mul_with_flags",
+    "status": "PASS",
+    "message": "All checks passed successfully",
+    "log_file": "C:\\Users\\lucad\\Desktop\\simple_cpu\\testing\\test_output\\mul_with_flags.log"
+  },
+  {
+    "name": "register_file_test",
+    "status": "PASS",
+    "message": "All checks passed successfully",
+    "log_file": "C:\\Users\\lucad\\Desktop\\simple_cpu\\testing\\test_output\\register_file_test.log"
+  },
+  {
+    "name": "shift_test",
+    "status": "PASS",
+    "message": "All checks passed successfully",
+    "log_file": "C:\\Users\\lucad\\Desktop\\simple_cpu\\testing\\test_output\\shift_test.log"
+  },
+  {
+    "name": "subsequent_out_test",
+    "status": "PASS",
+    "message": "All checks passed successfully",
+    "log_file": "C:\\Users\\lucad\\Desktop\\simple_cpu\\testing\\test_output\\subsequent_out_test.log"
+  }
+]

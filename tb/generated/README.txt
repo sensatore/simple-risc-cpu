@@ -1,0 +1,1 @@
+The directories in this folder are not necessary as the run_test.py script will generate them anyways. However, they are kept here if direct analysis is needed.

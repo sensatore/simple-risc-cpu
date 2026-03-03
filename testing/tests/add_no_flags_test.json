@@ -1,0 +1,39 @@
+{
+    "test_name": "ADD_No_Flags_Test",
+    "description": "Test ADD without flags.",
+    "assembly": [
+        "IN R0",
+        "IN R1",
+        "ADD R1, R0",
+        "OUT R1",
+
+        "IN R2",
+        "ADD R2, R1",
+        "OUT R2",
+
+        "IN R3",
+        "ADD R3, R2",
+        "OUT R3",
+
+        "ADD R0, R3",
+        "OUT R0",
+
+        "ADD R1, R0",
+        "OUT R1",
+
+        "ADD R2, R1",
+        "OUT R2"
+    ],
+    "inputs": ["0x05", "0x03", "0x02", "0x04"],
+    "expected": {
+        "output_stages": [
+            { "value": "0x08" },
+            { "value": "0x0A" },
+            { "value": "0x0E" },
+            { "value": "0x13" },
+            { "value": "0x1B" },
+            { "value": "0x25" }
+        ],
+        "sr_final": "0x00"
+    }
+}

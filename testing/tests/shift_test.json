@@ -1,0 +1,41 @@
+{
+    "test_name": "Shift_Test",
+    "description": "Test Shift Flags and results.",
+    "assembly": [
+        "IN R0",
+        "LSL R0",
+        "OUT R0",
+
+        "RCSR R1",
+        "OUT R1",
+
+        "LSL R0",
+        "OUT R0",
+
+        "RCSR R2",
+        "OUT R2",
+
+        "IN R1",
+        "LSR R1",
+        "OUT R1",
+
+        "RCSR R3",
+        "OUT R3",
+
+        "LSR R1",
+        "OUT R1"
+    ],
+    "inputs": ["0x81", "0x03"],
+    "expected": {
+        "output_stages": [
+            { "value": "0x02" },
+            { "value": "0x03" },
+            { "value": "0x04" },
+            { "value": "0x01" },
+            { "value": "0x01" },
+            { "value": "0x03" },
+            { "value": "0x00" }
+        ],
+        "sr_final": "0x02"
+    }
+}

@@ -1,0 +1,2 @@
+University Project for the course Electronics and Communication Systems (UniPi).
+Development of a simple RISC CPU with VHDL, Modelsim and Vivado, together with a high-level Python-based testing suite. 

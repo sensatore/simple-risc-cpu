@@ -1,0 +1,33 @@
+{
+    "test_name": "Subsequent_OUT_Test",
+    "description": "Verifies that the delay introduced by the OUT register is respected with subsequent OUT",
+    "assembly": [
+        "IN R0",
+        "IN R1",
+        "ADD R1, R0",
+        "IN R2",
+        "MUL R0, R1",
+        "MOV R3, R0",
+        "ADD R3, R2",
+        "ADD R0, R3",
+        "IN R2",
+        "ADD R2, R0",
+        "MOV R1, R2",
+        "ADD R1, R3",
+        
+        "OUT R0",
+        "OUT R1",
+        "OUT R2",
+        "OUT R3"
+    ],
+    "inputs": ["0x03", "0x02", "0x0A", "0x01"],
+    "expected": {
+        "output_stages": [
+            { "value": "0x28" },
+            { "value": "0x42" },
+            { "value": "0x29" },
+            { "value": "0x19" }
+        ], 
+        "sr_final": "0x00"
+    }
+}

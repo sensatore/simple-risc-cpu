@@ -1,0 +1,40 @@
+{
+    "test_name": "Register_File_Persistence_Test",
+    "description": "Tests operations on all registers and OP Rx, Rx to ensure correctness of dual read port.",
+    "assembly": [
+        "IN R0",
+        "ADD R0, R0",
+        "OUT R0",
+
+        "IN R1",
+        "MUL R1, R1",
+        "OUT R1",
+
+        "IN R2",
+        "OUT R2",
+
+        "ADD R2, R0",
+        "MUL R2, R1",
+        "LSL R2",
+        "IN R3",
+        "MOV R2, R3",
+        "ADD R3, R3",
+        "RCSR R0",
+        "OUT R0"
+    ],
+    "inputs": [
+        "0x05",
+        "0x10",
+        "0xAA",
+        "0x00"
+    ],
+    "expected": {
+        "output_stages": [
+            { "value": "0x0A" },
+            { "value": "0x00" },
+            { "value": "0xAA" },
+            { "value": "0x09" }
+        ],
+        "sr_final": "0x08"
+    }
+}

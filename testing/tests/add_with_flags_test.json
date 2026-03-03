@@ -1,0 +1,37 @@
+{
+    "test_name": "ADD_With_Flags_Test",
+    "description": "Test ADD flags.",
+    "assembly": [
+        "IN R0",
+        "IN R1",
+        "ADD R1, R0",
+        "OUT R1",
+        
+        "RCSR R2",
+        "OUT R2",
+        
+        "IN R0",
+        "IN R3",
+        "ADD R3, R0",
+        "RCSR R2",
+        
+        "OUT R3",
+        "OUT R2",
+
+        "IN R0",
+        "ADD R0, R0",
+        "RCSR R1",
+        "OUT R1"
+    ],
+    "inputs": ["0xFF", "0x01", "0xFF", "0x02", "0x00"],
+    "expected": {
+        "output_stages": [
+            { "value": "0x00" },
+            { "value": "0x0D" },
+            { "value": "0x01" },
+            { "value": "0x05" },
+            { "value": "0x09" }
+        ],
+        "sr_final": "0x08"
+    }
+}

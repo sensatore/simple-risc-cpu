@@ -1,0 +1,35 @@
+{
+    "test_name": "Full_ALU_Test",
+    "description": "Test flag persistence across ALU operations.",
+    "assembly": [
+        "IN R0",
+        "IN R1",
+        "ADD R1, R0",
+        "RCSR R2",
+        "OUT R2",
+
+        "LSL R1",
+        "RCSR R3",
+        "OUT R3",
+
+        "IN R0",
+        "IN R1",
+        "MUL R1, R0",
+        "RCSR R2",
+        "OUT R2",
+
+        "LSR R1",
+        "RCSR R3",
+        "OUT R3"
+    ],
+    "inputs": ["0xFF", "0x01", "0x10", "0x10"],
+    "expected": {
+        "output_stages": [
+            { "value": "0x0D" },
+            { "value": "0x0D" },
+            { "value": "0x0D" },
+            { "value": "0x0D" }
+        ],
+        "sr_final": "0x0C"
+    }
+}

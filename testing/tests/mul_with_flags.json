@@ -1,0 +1,44 @@
+{
+    "test_name": "MUL_With_Flags_Test",
+    "description": "Test MUL flags",
+    "assembly": [
+        "IN R0",
+        "IN R1",
+        "MUL R1, R0",
+        "OUT R1",
+
+        "RCSR R2",
+        "OUT R2",
+
+        "IN R0",
+        "IN R1",
+        "MUL R1, R0",
+        "OUT R1",
+        
+        "RCSR R2",
+        "OUT R2",
+        
+        "IN R0",
+        "IN R1",
+        "MUL R1, R0",
+        "OUT R1"
+    ],
+    "inputs": [
+        "0x00",
+        "0x05",
+        "0x10",
+        "0x10",
+        "0x10",
+        "0x11"
+    ],
+    "expected": {
+        "output_stages": [
+            { "value": "0x00" },
+            { "value": "0x09" },
+            { "value": "0x00" },
+            { "value": "0x0D" },
+            { "value": "0x10" }
+        ],
+        "sr_final": "0x04"
+    }
+}

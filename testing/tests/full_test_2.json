@@ -1,0 +1,35 @@
+{
+    "test_name": "Full_Integration_Test_2",
+    "description": "Complete test using all instruction types.",
+    "assembly": [
+        "IN R0",
+        "IN R1",
+        "ADD R0, R1",
+        "MOV R2, R0",
+        "ADD R2, R2",
+        "OUT R2",
+
+        "IN R3",
+        "MUL R2, R3",
+        "OUT R2",
+        
+        "MOV R1, R2",
+        "ADD R1, R0",
+        "OUT R1",
+        
+        "RCSR R3",
+        "OUT R3",
+        "IN R0",
+        "ADD R0, R0"
+    ],
+    "inputs": ["0x03", "0x04", "0x02", "0x00"],
+    "expected": {
+        "output_stages": [
+            { "value": "0x0E" },
+            { "value": "0x1C" },
+            { "value": "0x23" },
+            { "value": "0x01" }
+        ],
+        "sr_final": "0x08"
+    }
+}
